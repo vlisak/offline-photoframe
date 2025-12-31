@@ -42,7 +42,7 @@ cd /cesta/k/web_serveru
 python3 /cesta/k/slideshow_script.py
 ```
 
-### Desktop entry (`.desktop`)
+### Desktop entry
 
 Umístění:
 
