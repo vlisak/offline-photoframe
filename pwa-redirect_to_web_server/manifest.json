@@ -1,0 +1,15 @@
+{
+  "name": "Fotorámeček",
+  "short_name": "Fotorámeček",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff",
+  "theme_color": "#fff",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

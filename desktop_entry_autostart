@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=desktop_entry_autostart
+Exec="bash_script_for_autostart_path"
+X-GNOME-Autostart-enabled=true
