@@ -70,10 +70,6 @@ Ulož do adresáře definovaného v `IMG_DIR`.
 -   `png`
 -   `webp`
 
-## Licence
+## Licence a použití
 
-MIT License -- volné použití i úpravy.
-
-## Autor
-
-`<Vaše jméno nebo GitHub profil>`{=html}
+Žádné licence - free for all
