@@ -1,4 +1,4 @@
-# Raspberry Pi Slideshow + Web Server
+# Raspberry Pi Slideshow + Web Server on Hotspot for wireless picture uploading
 
 Řešení pro automatické přehrávání slideshow obrázků na Raspberry Pi s
 paralelně běžícím webovým serverem (běží na hotspotu rPi pro nahrávání obrázků přes appku v telefonu - PWA redirect) a Python backendem.
